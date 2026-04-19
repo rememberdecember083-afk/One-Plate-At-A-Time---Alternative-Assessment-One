@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Signup - One Plate at a Time</title>
+  <link rel="stylesheet" href="index2.css">
+</head>
+
+<body>
+
+<div class="container">
+  <div class="card">
+
+    <h1>One Plate at a Time</h1>
+    <p class="subtitle">Join us in the fight against hunger.</p>
+
+    <form onsubmit="return validateForm()">
+
+      <!-- PERSONAL INFO -->
+      <h3>Personal Information</h3>
+
+      
+      <input type="text" id="fullName" placeholder="Full Name" onblur="validateForm()">
+      <span id="nameError"></span>
+
+      <input type="date" id="birthdate">
+      <span id="birthError"></span>
+
+      <div class="group">
+        <p>Sex:</p>
+        <label><input type="radio" name="sex" value="Male"> Male</label>
+        <label><input type="radio" name="sex" value="Female"> Female</label>
+      </div>
+      <span id="sexError"></span>
+
+      <input type="text" id="email" placeholder="Email">
+      <span id="emailError"></span>
+
+      <!-- ACCOUNT -->
+      <h3>Account Details</h3>
+
+      <input type="text" id="username" placeholder="Username">
+      <span id="userError"></span>
+
+      <input type="password" id="password" placeholder="Password">
+      <span id="passError"></span>
+
+      <input type="password" id="confirmPassword" placeholder="Confirm Password">
+      <span id="confirmError"></span>
+
+      <!-- TOPIC QUESTIONS -->
+      <h3>Get Involved</h3>
+
+      <label>How would you like to help?</label>
+      <select id="helpType">
+        <option value="">-- choose --</option>
+        <option>Donate food</option>
+        <option>Volunteer</option>
+        <option>Spread awareness</option>
+      </select>
+      <span id="helpError"></span>
+
+      <label>What causes do you support?</label>
+      <div class="group">
+        <label><input type="checkbox" name="causes"> Hunger</label>
+        <label><input type="checkbox" name="causes"> Poverty</label>
+        <label><input type="checkbox" name="causes"> Nutrition</label>
+      </div>
+      <span id="causeError"></span>
+
+      <label>How often can you help?</label>
+      <div class="group">
+        <label><input type="radio" name="frequency"> Weekly</label>
+        <label><input type="radio" name="frequency"> Monthly</label>
+        <label><input type="radio" name="frequency"> Rarely</label>
+      </div>
+      <span id="freqError"></span>
+
+      <button type="submit">Join Us & Help Feed Lives</button>
+
+      <p id="successMessage"></p>
+
+    </form>
+
+    <a href="index2.html" class="back">← Back to Homepage</a>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

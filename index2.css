@@ -1,0 +1,109 @@
+/* PAGE */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e9e2cf; 
+  margin: 0;
+  padding: 0;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+/* CARD */
+.card {
+  background-color: #f3e3b5; 
+  padding: 25px 30px;
+  border-radius: 12px;
+  width: 360px;
+}
+
+/* HEADINGS */
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+h3 {
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+/* INPUTS */
+input[type="text"],
+input[type="date"],
+input[type="email"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #d4a64a;
+  background-color: #f8edd1;
+  box-sizing: border-box;
+}
+
+/* GROUPS (radio + checkbox) */
+.group {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap; 
+}
+
+.group label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+
+/* ERROR MESSAGES */
+span {
+  display: block;
+  color: #c25b00; 
+  font-size: 0.85em;
+  margin-bottom: 10px;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #d9912b; 
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 1em;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #c67f1f;
+}
+
+/* SUCCESS MESSAGE */
+#successMessage {
+  color: green;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* LINK */
+a {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  text-decoration: none;
+  color: black;
+}
